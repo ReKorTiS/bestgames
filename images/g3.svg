@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="66.981422mm"
+   height="63.669178mm"
+   viewBox="0 0 66.981422 63.669178"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.71891835"
+     inkscape:cx="396.42889"
+     inkscape:cy="570.99669"
+     inkscape:window-width="973"
+     inkscape:window-height="801"
+     inkscape:window-x="351"
+     inkscape:window-y="99"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="66.981422"
+       height="63.669178"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Слой 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-48.947948,-160.46096)">
+    <g
+       id="g2">
+      <ellipse
+         style="fill:#3873f1;fill-opacity:1;stroke-width:0.271485"
+         id="path1"
+         cx="71.228149"
+         cy="202.41638"
+         rx="22.280201"
+         ry="21.713755" />
+      <ellipse
+         style="fill:#ffa500;fill-opacity:1;fill-rule:evenodd;stroke-width:0.264583"
+         id="path2"
+         cx="90.903351"
+         cy="185.30296"
+         rx="25.026022"
+         ry="24.842007" />
+      <ellipse
+         style="fill:#222222;fill-opacity:1;fill-rule:evenodd;stroke-width:0.143071"
+         id="path2-8"
+         cx="78.067078"
+         cy="197.66473"
+         rx="13.532589"
+         ry="13.433085" />
+    </g>
+  </g>
+</svg>

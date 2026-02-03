@@ -1,0 +1,87 @@
+
+*{
+    margin: 0; 
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    list-style-type: none;
+    text-decoration: none;
+    font-size: 18px;
+}
+html{
+    height: 100%;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+}
+header>a>div{
+    height: 38px;
+    width: 40px;
+}
+img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+h1{
+    font-size: 28px;
+}
+h2{
+    font-size: 24px;
+}
+a, span{
+    color: #3873f1;
+}
+a:hover{
+    color: orange;
+    transition: 400ms;
+}
+.dark  header, .dark  footer{
+    background-color: #222;
+    padding: 20px 2vw;
+}
+.light header, .light footer{
+    background-color: #464646;
+    padding: 20px 2vw;
+}
+.dark main{
+    flex-grow: 1;
+    background-color: #444;
+}
+.light main{
+    flex-grow: 1;
+    background-color: #fff;
+}
+header{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+}
+header nav{
+    flex-grow: 1;
+}
+header>a, header nav, header>div{
+    display: flex;
+    gap: 1vw;
+    justify-content: center;
+}
+footer{
+    display: grid;
+    grid-template-rows: 1fr 5fr;
+    justify-content: center;
+}
+footer>div{
+    gap: 4vw;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+}
+footer div:nth-child(2) div, footer nav{
+    display: flex;
+    flex-direction: column;
+    gap:1vw;
+}

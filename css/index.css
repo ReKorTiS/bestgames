@@ -1,0 +1,160 @@
+main{
+    padding: 1vw 20px;    
+    display: flex;
+    flex-direction: column;
+    gap: 1vw;
+    align-items: center;
+}
+section{
+    display: grid;
+    justify-self: center;
+    padding: 20px 1vw ;
+    gap: 1vw;
+    width: 60vw;
+    background-color: lightgray;
+    border-radius: 4px;
+}
+section h2{
+    text-align: center;
+}
+.new-games{
+    display: grid;
+    justify-content: center;
+}
+.slider {
+    width: 30vw; 
+    height: 20vw;
+    overflow: hidden;
+    position: relative;
+    border-radius: 4px;
+    
+}
+.slider .slides .slide{
+    display: grid;
+}
+.slider .slides .slide>div{
+    height: 100%;
+}
+.slider .slides .slide>a{
+    text-align: center;
+}
+
+.slider .slides .slide p, .slider .slides .slide button{
+    justify-self: center;
+}
+.slides {
+    display: flex; 
+    transition: transform 0.5s ease-in-out; 
+}
+.slide {
+    display: grid;
+    width: 100%; 
+    flex-shrink: 0; 
+    gap: 4px;
+}
+input[type="radio"] {
+    display: none;
+}
+.controls {
+    text-align: center; 
+    margin-top: 10px; 
+}
+.controls label {
+    display: inline-block; 
+    width: 20px;
+    height: 20px;
+    background: gray; 
+    border-radius: 50%;
+    margin: 5px; 
+    cursor: pointer; 
+}
+
+input:checked + label {
+    background: black;
+}
+.search div div article{
+    display: grid;
+    grid-template-columns: 5fr 1fr;
+    gap: 1vw;
+}
+.search div div article input{
+    padding: 8px 1vw;
+    border-radius: 4px;
+    border: none;
+}
+.search div div article button{
+    background-color: #3873f1;
+    color:white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.search div div article button:hover{
+    background-color: orange;
+}
+.advantages>div{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
+}
+.advantages div ul{
+    display: flex;
+    flex-direction: column;
+    gap: 1vw;
+}
+.advantages div ul li {
+    display: flex;
+    gap: 1vw;
+    align-items: center;
+}
+.advantages div ul li div{
+    width: 40px;
+    height: 38px;
+    border-radius: 4px;
+}
+.popular-games>div{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items:center;
+    gap: 2vw;
+}
+.popular-games div article{
+    display: grid;
+    justify-items: center;
+    border: 1px solid black;
+    padding: 20px 1vw ;
+    border-radius: 4px;
+    gap: 4px;
+    cursor: pointer;
+}
+.popular-games div article p:nth-child(5){
+    color: orange
+}
+.popular-games div article a, .slides a{
+    padding: 8px 2vw;
+    background-color: #3873f1;
+    color:white;
+    border-radius: 4px;
+}
+.popular-games div article a:hover, .slides a:hover{
+    background-color: orange;
+    transition: 400ms;
+}
+.popular-games div article:hover{
+    transform: scale(1.03);
+    transition: 400ms;
+}
+.popular-games div article div{
+    height: 150px;
+    width: 100%;
+}
+.partners>div{
+    display: flex;
+    gap: 8vw;
+    justify-content: center;
+}
+.partners div article div{
+    width: 80px;
+    height: 76px;
+    border-radius: 4px;
+}
